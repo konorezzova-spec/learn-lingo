@@ -1,7 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 
-type Theme = "yellow" | "green" | "blue" | "red" | "orange";
+export type Theme = "yellow" | "green" | "blue" | "red" | "orange";
 
 interface ThemeStore {
   theme: Theme;
