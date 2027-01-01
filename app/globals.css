@@ -3,6 +3,7 @@
   --background-light: #ffffff;
   --text-bright: #121417;
   --text-dull: rgba(18, 20, 23, 0.8);
+  --text-duller: rgba(18, 20, 23, 0.7);
   --font-family: var(--font-roboto), sans-serif;
 }
 
@@ -18,23 +19,33 @@
 [data-theme="yellow"] {
   --main: #f4c550;
   --light: #fbe9ba;
+  --gradient: linear-gradient(180deg, #eeb055 0%, #d08f38 100%);
+  --apple: linear-gradient(180deg, #fbe9ba 0%, #e7c885 100%);
 }
 
 [data-theme="green"] {
   --main: #9fbaae;
   --light: #cbded3;
+  --gradient: linear-gradient(180deg, #295761 0%, #183e49 100%);
+  --apple: linear-gradient(180deg, #cbded3 0%, #9eb9ad 100%);
 }
 [data-theme="blue"] {
   --main: #9fb7ce;
   --light: #bfd6ea;
+  --gradient: linear-gradient(180deg, #314b6e 0%, #1f385a 100%);
+  --apple: linear-gradient(180deg, #bfd6ea 0%, #9fb6cd 100%);
 }
 [data-theme="red"] {
   --main: #e0a39a;
   --light: #f2c0bd;
+  --gradient: linear-gradient(180deg, #b03f3e 0%, #982a27 100%);
+  --apple: linear-gradient(180deg, #f1c0bd 0%, #dfa299 100%);
 }
 [data-theme="orange"] {
   --main: #f0aa8d;
   --light: #f4c8ba;
+  --gradient: linear-gradient(180deg, #e17650 0%, #ca5b38 100%);
+  --apple: linear-gradient(180deg, #f3c8ba 0%, #efa98c 100%);
 }
 
 html {
